@@ -1,0 +1,1 @@
+Chapter 1 was to see if you have basic Python understanding. There are no assignments worth uploading for this chapter, since it were basic questions about python coding.
